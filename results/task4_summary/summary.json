@@ -1,0 +1,58 @@
+[
+  {
+    "stage": "1. Baseline (L12, unweighted)",
+    "test_accuracy": 0.4939,
+    "test_macro_f1": 0.1437,
+    "test_weighted_f1": 0.3656,
+    "balanced_score": 0.2547
+  },
+  {
+    "stage": "2. Baseline (L12, inv_freq)",
+    "test_accuracy": 0.272,
+    "test_macro_f1": 0.2065,
+    "test_weighted_f1": 0.3016,
+    "balanced_score": 0.254
+  },
+  {
+    "stage": "3. Class Weight (L12, focal+sqrt)",
+    "test_accuracy": 0.4704,
+    "test_macro_f1": 0.2324,
+    "test_weighted_f1": 0.4291,
+    "balanced_score": 0.3308
+  },
+  {
+    "stage": "4. Layer Probe (L8, focal+sqrt)",
+    "test_accuracy": 0.5114,
+    "test_macro_f1": 0.2825,
+    "test_weighted_f1": 0.4806,
+    "balanced_score": 0.3815
+  },
+  {
+    "stage": "5. Task 2 Winner (W-All, meanstd, MLP)",
+    "test_accuracy": 0.4808,
+    "test_macro_f1": 0.2985,
+    "test_weighted_f1": 0.4696,
+    "balanced_score": 0.384
+  },
+  {
+    "stage": "6. Trial 3B (Unfreeze 6, 2e-5)",
+    "test_accuracy": 0.467,
+    "test_macro_f1": 0.2905,
+    "test_weighted_f1": 0.4632,
+    "balanced_score": 0.3768
+  },
+  {
+    "stage": "7. Trial 3C (2-stage, attn, 5e-6)",
+    "test_accuracy": 0.4843,
+    "test_macro_f1": 0.2563,
+    "test_weighted_f1": 0.4569,
+    "balanced_score": 0.3566
+  },
+  {
+    "stage": "8. Trial 3D (2-stage, meanstd, 1e-5)",
+    "test_accuracy": 0.4793,
+    "test_macro_f1": 0.2877,
+    "test_weighted_f1": 0.469,
+    "balanced_score": 0.3784
+  }
+]

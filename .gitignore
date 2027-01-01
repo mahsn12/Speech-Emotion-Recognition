@@ -1,0 +1,6 @@
+/.venv/
+/.runtime/
+/data/
+/checkpoints/
+/results/
+__pycache__/

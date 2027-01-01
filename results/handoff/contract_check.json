@@ -1,0 +1,50 @@
+{
+  "split": "dev",
+  "transcript_csv": "data\\annotations\\dev_sent_emo.csv",
+  "checkpoint": "checkpoints\\task3_2stage_unfreeze6_meanstd\\audio_model.pt",
+  "aligned_clips": 1108,
+  "text_only_rows": 1,
+  "sample_clip_keys": [
+    [
+      "dev",
+      104,
+      14
+    ],
+    [
+      "dev",
+      110,
+      0
+    ],
+    [
+      "dev",
+      104,
+      9
+    ]
+  ],
+  "audio_shape": [
+    3,
+    196,
+    768
+  ],
+  "frame_mask_shape": [
+    3,
+    196
+  ],
+  "padded_frames_per_clip": [
+    119,
+    74,
+    0
+  ],
+  "labels": [
+    "neutral",
+    "surprise",
+    "fear",
+    "sadness",
+    "joy",
+    "disgust",
+    "anger"
+  ],
+  "device": "cuda",
+  "attention_check": "passed",
+  "text_queries": "synthetic tensors for the attention contract check"
+}
